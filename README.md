@@ -1,3 +1,5 @@
+
+ site est en ligne sur https://vbenji23.github.io/cap-perdu-ctf/
 # ⚓ Cap Perdu — CTF de cybersécurité maritime
 
 > Le porte-conteneurs **MV Albatros Gris** a dévié de sa route dans le golfe de Gascogne… alors que tous ses écrans affichent un cap parfaitement normal.
