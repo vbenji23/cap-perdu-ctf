@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cap Perdu — CTF cybersécurité maritime</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="radar" aria-hidden="true"><div class="sweep"></div><div class="blip b1"></div><div class="blip b2"></div></div>
+  <div class="brand">
+    <h1>CAP PERDU</h1>
+    <p>MV Albatros Gris · Golfe de Gascogne · 06/12/2026</p>
+  </div>
+  <div class="score">
+    <div><span id="score">0</span>/18 drapeaux</div>
+    <div class="bar"><div id="bar-fill"></div></div>
+    <div id="rank" class="rank">Mousse</div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="chapters" class="sidebar"></nav>
+  <main id="main"></main>
+</div>
+
+<footer class="foot">
+  CTF fictif à but pédagogique. Navire, armateur, personnes et domaines sont inventés.
+  <button id="reset" class="link">Réinitialiser la progression</button>
+</footer>
+
+<script src="js/sha256.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
